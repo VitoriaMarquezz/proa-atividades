@@ -1,0 +1,156 @@
+body {
+  background-color: #101827;
+  color: #fff;
+  margin: 0;
+}
+
+/* CABEÇALHO */
+
+#cabecalho {
+  background-color: #17243a;
+  text-align: center;
+
+  width: 95%;
+
+  margin-top: 15px;
+  margin-bottom: 20px;
+  margin-left: 2%;
+  margin-right: 2%;
+
+  padding: 10px;
+}
+
+h1 {
+  color: #087cf0;
+  text-align: center;
+}
+
+/* APRESENTAÇÃO DO EVENTO */
+
+#apresentacao {
+  background-color: #17243a;
+
+  width: 95%;
+  height: auto;
+
+  margin-top: 20px;
+  margin-bottom: 20px;
+  margin-left: 2%;
+  margin-right: 2%;
+
+  padding: 10px;
+}
+
+h2 {
+  color: #087cf0;
+}
+
+/* IMAGEM DO EVENTO */
+
+#imagem-evento {
+  background-color: #101827;
+  text-align: center;
+
+  margin: 10px;
+  padding: 10px;
+}
+
+img {
+  width: 80%;
+  height: auto;
+}
+
+/* MODALIDADES */
+
+#modalidades {
+  background-color: #17243a;
+
+  width: 95%;
+  height: auto;
+
+  margin-top: 20px;
+  margin-bottom: 20px;
+  margin-left: 2%;
+  margin-right: 2%;
+
+  padding: 10px;
+}
+
+/* PROGRAMAÇÃO DO CAMPEONATO */
+
+#programacao {
+  background-color: #17243a;
+
+  width: 95%;
+  height: auto;
+
+  margin-top: 20px;
+  margin-bottom: 20px;
+  margin-left: 2%;
+  margin-right: 2%;
+
+  padding: 10px;
+}
+
+/* TABELA */
+
+table,
+td,
+th {
+  border: 1px solid #087cf0;
+  border-collapse: collapse;
+}
+
+table {
+  width: 90%;
+}
+
+td,
+th {
+  text-align: center;
+  padding: 10px;
+}
+
+th {
+  background-color: #087cf0;
+}
+
+tbody {
+  background-color: #202f46;
+}
+
+tfoot {
+  background-color: #087cf0;
+}
+
+/* FORMULÁRIO DE INSCRIÇÃO */
+
+#cadastro {
+  background-color: #17243a;
+
+  width: 95%;
+  height: auto;
+
+  margin-top: 20px;
+  margin-bottom: 20px;
+  margin-left: 2%;
+  margin-right: 2%;
+
+  padding: 10px;
+}
+
+/* RODAPÉ */
+
+#rodape {
+  background-color: #17243a;
+  text-align: center;
+
+  width: 95%;
+
+  margin-top: 20px;
+  margin-bottom: 15px;
+  margin-left: 2%;
+  margin-right: 2%;
+
+  padding: 10px;
+}

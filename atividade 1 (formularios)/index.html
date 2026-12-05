@@ -1,59 +1,270 @@
 <!doctype html>
-<!-- sempre configurar para pt-br -->
 <html lang="pt-br">
-    <link rel="stylesheet" href="style.css">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- titulo do site -->
-    <title>Tabela completa</title>
+    <title>GameZone - Campeonato de Games</title>
+    <link rel="stylesheet" href="src/styles/style.css" />
   </head>
+
   <body>
-    <table>
-      <!-- titulo da tabela -->
-      <caption>
-        Titulo da tabela
-      </caption>
-      <!-- Cabeçalho da tabela -->
-      <thead>
-        <tr>
-          <th>Mês</th>
-          <th>Serviço</th>
-          <th>Valor</th>
-        </tr>
-      </thead>
-      <!-- corpor da tabela -->
-      <tbody>
-        <tr class="titulo">
-          <td>Janeiro</td>
-          <td>Consultoria</td>
-          <td>R$ 2.000</td>
-        </tr>
+    <!-- CABEÇALHO -->
+    <div id="cabecalho">
+      <h1>GameZone</h1>
+      <p>O mundo dos games começa aqui!</p>
+    </div>
 
-        <tr>
-          <td rowspan="2">Fevereiro</td>
-          <td>Desenvolvimento</td>
-          <td>R$ 8.000</td>
-        </tr>
+    <!-- APRESENTAÇÃO DO EVENTO -->
+    <div id="apresentacao">
+      <h2>Campeonato de Games 2026</h2>
 
-        <tr>
-          <td>suporte</td>
-          <td>R$ 3.000</td>
-        </tr>
+      <p>
+        Venha participar do nosso campeonato de jogos! Mostre suas habilidades,
+        faça novas amizades e dispute grandes partidas.
+      </p>
 
-        <tr>
-          <td>Março</td>
-          <td>front-end</td>
-          <td>R$ 9.000</td>
-        </tr>
-      </tbody>
-      <!-- rodapé da tabela -->
-      <tfoot>
-        <tr>
-          <th colspan="2">Total Geral</th>
-          <td>R$ 15.000</td>
-        </tr>
-      </tfoot>
-    </table>
+      <!-- IMAGEM -->
+      <div id="imagem-evento">
+        <img
+          src="https://images.unsplash.com/photo-1542751371-adc38448a05e"
+          alt="Jogadores participando de um campeonato de games"
+        />
+      </div>
+
+      <p>
+        Conheça também o jogo:
+        <a href="https://www.callofduty.com/"> Call of Duty </a>
+      </p>
+    </div>
+
+    <!-- MODALIDADES -->
+    <div id="modalidades">
+      <h2>Modalidades disponíveis</h2>
+
+      <p>
+        <strong>Call of Duty:</strong>
+        Estratégia, raciocínio e trabalho em equipe.
+      </p>
+
+      <p>
+        <strong>FIFA:</strong>
+        Competição e habilidade no futebol virtual.
+      </p>
+
+      <p>
+        <strong>Valorant:</strong>
+        Precisão, comunicação e estratégia.
+      </p>
+    </div>
+
+    <!-- TABELA DE PROGRAMAÇÃO -->
+    <div id="programacao">
+      <h2>Programação do campeonato</h2>
+
+      <table>
+        <caption>
+          Horários do evento
+        </caption>
+
+        <thead>
+          <tr>
+            <th>Horário</th>
+            <th>Atividade</th>
+            <th>Modalidade</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>09:00</td>
+            <td>Início do evento</td>
+            <td>Geral</td>
+          </tr>
+
+          <tr>
+            <td>10:00</td>
+            <td>Primeira rodada</td>
+            <td>Call of Duty</td>
+          </tr>
+
+          <tr>
+            <td>14:00</td>
+            <td>Segunda rodada</td>
+            <td>Valorant</td>
+          </tr>
+
+          <tr>
+            <td>16:00</td>
+            <td>Final</td>
+            <td>FIFA</td>
+          </tr>
+        </tbody>
+
+        <tfoot>
+          <tr>
+            <th colspan="2">Encerramento</th>
+            <td>18:00</td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+
+    <!-- FORMULÁRIO DE INSCRIÇÃO -->
+    <div id="cadastro">
+      <h2>Faça sua inscrição!</h2>
+
+      <p>Preencha seus dados para participar do campeonato.</p>
+
+      <form action="index.js" method="get">
+        <!-- DADOS PESSOAIS -->
+        <fieldset>
+          <legend>Dados pessoais</legend>
+
+          <label for="nome">Nome completo:</label>
+
+          <input
+            type="text"
+            name="nome"
+            id="nome"
+            placeholder="Digite seu nome"
+            required
+            minlength="4"
+            maxlength="40"
+          />
+
+          <br />
+
+          <label for="email">E-mail:</label>
+
+          <input
+            type="email"
+            name="email"
+            id="email"
+            placeholder="Digite seu e-mail"
+            required
+          />
+
+          <br />
+
+          <label for="senha">Senha:</label>
+
+          <input
+            type="password"
+            name="senha"
+            id="senha"
+            placeholder="Crie uma senha"
+            required
+            minlength="8"
+            maxlength="10"
+          />
+
+          <br />
+
+          <label for="idade">Idade:</label>
+
+          <input
+            type="number"
+            name="idade"
+            id="idade"
+            min="12"
+            max="60"
+            value="18"
+            required
+          />
+        </fieldset>
+
+        <br />
+
+        <!-- INFORMAÇÕES DO JOGADOR -->
+        <fieldset>
+          <legend>Informações do jogador</legend>
+
+          <p>Qual modalidade você deseja jogar?</p>
+
+          <label for="cod">Call of Duty</label>
+
+          <input
+            type="radio"
+            name="modalidade"
+            id="cod"
+            value="Call of Duty"
+            required
+          />
+
+          <br />
+
+          <label for="fifa">FIFA</label>
+
+          <input type="radio" name="modalidade" id="fifa" value="FIFA" />
+
+          <br />
+
+          <label for="valorant">Valorant</label>
+
+          <input
+            type="radio"
+            name="modalidade"
+            id="valorant"
+            value="Valorant"
+          />
+
+          <br />
+
+          <p>Quais plataformas você possui?</p>
+
+          <label for="pc">PC</label>
+
+          <input type="checkbox" name="plataforma" id="pc" value="PC" />
+
+          <br />
+
+          <label for="playstation">PlayStation</label>
+
+          <input
+            type="checkbox"
+            name="plataforma"
+            id="playstation"
+            value="PlayStation"
+          />
+
+          <br />
+
+          <label for="xbox">Xbox</label>
+
+          <input type="checkbox" name="plataforma" id="xbox" value="Xbox" />
+
+          <br />
+
+          <p>
+            <label for="termos"> Aceita os termos de participação? </label>
+
+            <input type="checkbox" name="termos" id="termos" required />
+          </p>
+        </fieldset>
+
+        <!-- BOTÕES -->
+        <p>
+          <input type="submit" value="Enviar inscrição" />
+
+          <input type="reset" value="Limpar formulário" />
+        </p>
+      </form>
+    </div>
+
+    <!-- RODAPÉ -->
+    <div id="rodape">
+      <h2>GameZone</h2>
+
+      <p>Obrigado por participar do nosso campeonato!</p>
+
+      <p>Desenvolvido por um apaixonado por tecnologia e games.</p>
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script>
+      console.log("GameZone carregado com sucesso!");
+
+      alert("Seja bem-vindo ao GameZone!");
+    </script>
   </body>
 </html>
