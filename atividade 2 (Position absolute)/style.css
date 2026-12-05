@@ -1,0 +1,60 @@
+body{
+    background-color: black;
+}
+#camada1{
+    position: absolute;
+    background-color: blue;
+    color: white;
+    text-align: center;
+    width: 20%;
+    height: 20%;
+    top: 5%;
+    left: 10%;
+}
+#camada2{
+    position:absolute;
+    width: 60%;
+    height: 20%;
+    top: 5%;
+    left: 30%;
+    background-color: red;
+    color: white;
+    text-align: center;
+}
+#camada3{
+    position: absolute;
+    width: 80%;
+    top: 25%;
+    left: 10%;
+    background-color: green;
+    text-align: center;
+    color: white;
+}
+#camadafundo{
+    position: absolute;
+    width: 80%;
+    height: 50%;
+    background-color: red;
+    top: 27%;
+    left: 10%;
+}
+#camada4{
+ position: absolute;
+ width: 76%;
+ height: 46%;
+ background-color: yellow;
+ top:29%;
+ left: 12%;
+ text-align: center;
+ color: black;
+}
+#camada5{
+ position: absolute;
+ width: 80%;
+ height: 3%;
+ top: 77%;
+ background-color: gray;
+ left: 10%;
+ text-align: center;
+ color: white;
+}
